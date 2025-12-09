@@ -50,7 +50,7 @@ gem 'devise', '~> 4.9', '>= 4.9.4'
 gem 'devise-jwt', '~> 0.12.1'
 
 gem 'jsonapi-serializer'
-gem 'active_model_serializers', '~> 0.10.15'
+gem 'active_model_serializers', '~> 0.10.16'
 gem 'geocoder', '~> 1.8'
 gem 'kaminari', '~> 1.2'
 gem 'stripe', '~> 12.0'
